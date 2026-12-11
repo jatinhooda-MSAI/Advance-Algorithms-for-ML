@@ -1,0 +1,20 @@
+GA config: {'pop_size': 12, 'generations': 15, 'lifespan': 3, 'p_crossover': 0.9, 'p_mutation': 0.09090909090909091, 'fitness_transform': 'window', 'scale': 'log', 'seed': 0}
+gen   1  mean=0.8888  max=0.9580  unique=11  born=4  best=B65/relu
+gen   2  mean=0.9022  max=0.9600  unique=10  born=4  best=B32/relu
+gen   3  mean=0.9266  max=0.9600  unique=10  born=4  best=B32/relu
+gen   4  mean=0.8948  max=0.9613  unique=11  born=4  best=B30/relu
+gen   5  mean=0.9069  max=0.9623  unique=12  born=4  best=B28/relu
+gen   6  mean=0.9088  max=0.9633  unique=11  born=4  best=B44/relu
+gen   7  mean=0.9519  max=0.9650  unique=10  born=4  best=B18/relu
+gen   8  mean=0.9523  max=0.9650  unique=11  born=4  best=B18/relu
+gen   9  mean=0.9516  max=0.9650  unique=12  born=4  best=B18/relu
+gen  10  mean=0.9528  max=0.9650  unique=10  born=4  best=B18/relu
+gen  11  mean=0.9511  max=0.9650  unique=10  born=4  best=B18/relu
+gen  12  mean=0.9532  max=0.9650  unique= 9  born=4  best=B18/relu
+gen  13  mean=0.9540  max=0.9650  unique= 9  born=4  best=B18/relu
+gen  14  mean=0.9591  max=0.9650  unique= 9  born=4  best=B18/relu
+gen  15  mean=0.9596  max=0.9650  unique= 9  born=4  best=B18/relu
+
+best individual in the last generation: B=18 activation=relu val_F1=0.9650 (id 63, born gen 13, age 2)
+best individual ever (for reference):  B=18 activation=relu val_F1=0.9650
+fitness evaluations: 72 requested, 52 unique configs, 48 trained now (rest from cache)

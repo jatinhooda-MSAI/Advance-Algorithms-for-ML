@@ -1,0 +1,12 @@
+[PASS] O5 the first stopping rule produced false convergence at chance level; the final rule removes it: B with F1<0.1 under old rule: [192, 256, 384, 512, 768, 1024]; same B under final rule: [0.883, 0.883, 0.838, 0.784, 0.58, 0.434]
+[PASS] O6 exact duplicates of training images in the test set do not inflate the test F1 (effect < 0.002): {'train_test': 5, 'val_test': 0, 'train_val': 8, 'test_rows_seen_in_training': 5}; test F1 all 0.9750 vs without the 5 duplicated rows 0.9749
+[PASS] O6 validation F1 is not wildly optimistic vs test F1 (|gap| < 0.02): val 0.9650 vs test 0.9738 (5 seeds); 100/100 writers appear in both train and validation (random split mixes writers)
+[PASS] O3 shuffled labels -> validation F1 at chance (<= 0.15) for every config: {'B=16 relu': 0.129, 'B=128 tanh': 0.127, 'B=1024 sigmoid': 0.0403, 'B=18 relu': 0.1325}
+[PASS] O1 seed noise is the same size as the gaps between the best ReLU configs (a plateau, not a peak): avg seed std 0.0021; pick B=18 relu = 0.9665+/-0.0012; not significantly different (Welch p>0.05) from: ['B=16 relu', 'B=24 relu']
+[PASS] O1 the activation choice is real: tanh and sigmoid at B=16 are significantly worse than the pick: {'B=16 tanh': 0.0, 'B=16 sigmoid': 0.0}
+[PASS] O2 larger learning rate shrinks the small-B advantage (gap F1(B=16) - F1(B=1024)): lr=0.03: gap 0.0782, lr=0.1: gap 0.0301, lr=0.3: gap 0.0174
+[PASS] O2 the best B does not move down as the learning rate grows: {0.03: 16, 0.1: 16, 0.3: 16}
+[PASS] O2 a learning rate that blows up (lr=50) is flagged as diverged, stopped at once, and scored 0: diverged=True, val_f1=0.0000 after 0 epochs
+[PASS] O4 doubling the epoch cap does not let any budget-limited config overtake the pick: pick 0.9650; B=1024 relu: 0.934->0.934, B=64 sigmoid: 0.930->0.934, B=256 sigmoid: 0.883->0.886, B=384 sigmoid: 0.838->0.880, B=512 sigmoid: 0.784->0.834, B=768 sigmoid: 0.580->0.837, B=1024 sigmoid: 0.434->0.797
+
+10/10 checks passed

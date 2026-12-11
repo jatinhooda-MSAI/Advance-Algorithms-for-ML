@@ -1,0 +1,26 @@
+[PASS] T1 roulette[raw] frequencies match probabilities: 31 x 200k spins: chi2 p-values uniform (KS p=0.14), p_max/p_min=1.57, draws of zero-probability members=0
+[PASS] T1 roulette[window] frequencies match probabilities: 31 x 200k spins: chi2 p-values uniform (KS p=0.17), p_max/p_min=1.69, draws of zero-probability members=0
+[PASS] T2 all-equal fitness -> uniform wheel (window would divide by 0): [0.25 0.25 0.25 0.25]
+[PASS] T2 all-zero fitness (every net diverged) -> uniform wheel: [0.333 0.333 0.333]
+[PASS] T2 NaN/inf fitness treated as 0: [0.    0.    0.417 0.583]
+[PASS] T2 single individual gets probability 1: [1.]
+[PASS] T2 negative fitness clipped to 0 in raw mode: [0. 1.]
+[PASS] T2 crossover cut is never 0 or L (children are never plain copies of distinct parents): 500 crossovers of all-0/all-1 parents
+[PASS] T2 crossover of identical parents returns the parent: 
+[PASS] T2 every bit string decodes inside [16,1024]; extremes hit the bounds exactly: log: 16..1024, linear: 16..1024, 582 distinct B reachable
+[PASS] T2 activation gene is an index (no invalid codes as with 2 bits for 3 values): ['relu', 'sigmoid', 'tanh']
+[PASS] T2 invalid GA settings are rejected: [{'pop_size': 1}, {'lifespan': 0}, {'p_mutation': 1.5}, {'generations': -1}]
+[PASS] T2 smallest legal population (2) runs: pop=2, gens=3
+[PASS] T2 generations=0 returns the best of the initial population: 
+[PASS] T2 objective that always fails (NaN) does not crash; fitness recorded as 0: 
+[PASS] T3 invariants hold in 50 full runs (pop size, age < lifespan, 4 births/gen, B in range, child = splice of parents): {'size': 0, 'age': 0, 'births': 0, 'genes': 0, 'bounds': 0}
+[PASS] T4 real-grid: GA search finds configs as good as random search (best-ever, equal distinct evals): median regret GA last-gen pick=0.0027, GA best ever=0.0015, RS same calls=0.0015, RS same distinct=0.0017; GA trains 50 distinct configs for 72 calls
+[PASS] T4 real-grid: age-based selection costs accuracy (last-gen pick worse than best ever): 48% of runs report a worse config than one they had already found
+[PASS] T4 bowl(B=64,tanh): GA search finds configs as good as random search (best-ever, equal distinct evals): median regret GA last-gen pick=0.0006, GA best ever=0.0001, RS same calls=0.0001, RS same distinct=0.0001; GA trains 52 distinct configs for 72 calls
+[PASS] T4 bowl(B=64,tanh): age-based selection costs accuracy (last-gen pick worse than best ever): 66% of runs report a worse config than one they had already found
+[PASS] T4 flat landscape: GA picks are unbiased (activation uniform, log2 B uniform): activation counts [33, 36, 31] chi2 p=0.83; log2B KS p=0.42
+[PASS] T5 window scaling climbs higher than raw F1 (raw F1 ~ uniform wheel): final population mean 0.9535 vs 0.9303
+[PASS] T5 without mutation the population loses diversity: distinct configs in last generation 2.4 vs 9.6
+[PASS] T5 age-based selection loses the best-ever individual less often with a longer lifespan: best lost by the final generation: life1 57%, life3 48%, life6 37%
+
+24/24 checks passed

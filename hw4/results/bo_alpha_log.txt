@@ -1,0 +1,40 @@
+|   iter    |  target   |  log2_B   | activa... |
+-------------------------------------------------
+| 1         | 0.9001209 | 7.2928810 | sigmoid   |
+| 2         | 0.7851221 | 9.0655944 | sigmoid   |
+| 3         | 0.9388072 | 7.7413821 | tanh      |
+| 4         | 0.9467168 | 6.6255232 | tanh      |
+| 5         | 0.9640141 | 4.3402778 | relu      |
+| 6         | 0.9521706 | 4.0       | tanh      |
+| 7         | 0.9472687 | 4.8723793 | sigmoid   |
+| 8         | 0.9572873 | 5.9737282 | relu      |
+| 9         | 0.9515532 | 5.2003630 | tanh      |
+| 10        | 0.9516376 | 4.0       | sigmoid   |
+| 11        | 0.9557753 | 7.1742738 | relu      |
+| 12        | 0.9639438 | 4.0000055 | relu      |
+| 13        | 0.9622119 | 5.0408846 | relu      |
+| 14        | 0.9596246 | 6.5917007 | relu      |
+| 15        | 0.9639438 | 4.0       | relu      |
+| 16        | 0.9617624 | 4.6073477 | relu      |
+| 17        | 0.9326046 | 5.8605680 | sigmoid   |
+Data point [4. 1. 0. 0.] is not unique. 1 duplicates registered. Continuing ...
+| 18        | 0.9639438 | 4.0       | relu      |
+| 19        | 0.9601327 | 5.3296473 | relu      |
+| 20        | 0.9644419 | 4.4747052 | relu      |
+Data point [4. 1. 0. 0.] is not unique. 2 duplicates registered. Continuing ...
+| 21        | 0.9639438 | 4.0       | relu      |
+| 22        | 0.9644419 | 4.4405967 | relu      |
+Data point [4. 1. 0. 0.] is not unique. 3 duplicates registered. Continuing ...
+| 23        | 0.9639438 | 4.0       | relu      |
+| 24        | 0.9617200 | 4.7387722 | relu      |
+| 25        | 0.9640141 | 4.2907492 | relu      |
+Data point [4. 1. 0. 0.] is not unique. 4 duplicates registered. Continuing ...
+| 26        | 0.9639438 | 4.0       | relu      |
+| 27        | 0.9640141 | 4.2979068 | relu      |
+| 28        | 0.9639438 | 4.0000080 | relu      |
+| 29        | 0.9510612 | 4.5814106 | tanh      |
+| 30        | 0.9640141 | 4.2993250 | relu      |
+=================================================
+
+BO best: B=22 activation=relu val_F1=0.9644 (iteration 20; raw params {'log2_B': np.float64(4.474705243670561), 'activation': 'relu'})
+unique configs trained: 20 of 30 probes

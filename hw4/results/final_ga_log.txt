@@ -1,0 +1,4 @@
+[ga] B=18 activation=relu epochs=39 (val F1 during tuning 0.9650)
+[ga] test macro-F1 (seed 0): 0.9750
+[ga] test macro-F1 over seeds [0, 1, 2, 3, 4]: 0.9738 +/- 0.0012
+[ga] final training macro-F1: 1.0000
